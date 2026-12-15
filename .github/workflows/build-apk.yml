@@ -16,7 +16,7 @@ jobs:
       - name: Unzip Study First project
         run: |
           mkdir -p build_src
-          unzip -o StudyFirst-Android-v8.zip -d build_src
+          unzip -o StudyFirst-Android-v9.zip -d build_src
           sed -i "s/today's/daily/g" build_src/app/src/main/res/values/strings.xml
           sed -i "s/FontWeight.SemiBold/FontWeight.Medium/g" build_src/app/src/main/java/com/habitsfirst/app/widget/HabitsFirstWidget.kt
 
