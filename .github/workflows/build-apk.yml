@@ -18,6 +18,7 @@ jobs:
           mkdir -p build_src
           unzip -o StudyFirst-Android-v9.zip -d build_src
           sed -i 's/Finished "$habitTitle"!/Finished $habitTitle!/g' build_src/app/src/main/java/com/habitsfirst/app/service/StudyTimerService.kt
+          sed -i 's/RemoveCircleOutlineOpen/LockOpen/g' build_src/app/src/main/java/com/habitsfirst/app/ui/habits/HabitsScreen.kt
           
 
       - name: Set up JDK 17
