@@ -19,7 +19,7 @@ jobs:
       - name: Unzip Study First project
         run: |
           mkdir -p build_src
-          unzip -o StudyFirst-v1.7.2.zip -d build_src
+          unzip -o StudyFirst-v1.7.3.zip -d build_src
 
       - name: Decode Release Keystore (if configured in Secrets)
         env:
@@ -34,7 +34,7 @@ jobs:
           fi
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: 'temurin'
           java-version: '17'
@@ -66,8 +66,8 @@ jobs:
       - name: Publish Direct Download on GitHub Releases
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.7.2
-          name: Study First v1.7.2
+          tag_name: v1.7.3
+          name: Study First v1.7.3
           body: |
             Direct Android APK download — no zip extraction required.
             - Per-habit custom block time windows (e.g. Morning & Night study windows with afternoons free)
